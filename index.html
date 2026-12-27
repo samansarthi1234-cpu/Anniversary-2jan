@@ -1,0 +1,1267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Mahesh & Mansi Kosumbkar | Marriage Anniversary Invitation</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Elegant Serif, Script, Display & Clean Body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Custom Theme Variables & Typography */
+        :root {
+            --bg-deep: #160309;
+            --bg-burgundy: #2b0612;
+            --bg-plum: #3b0a1a;
+            --gold-light: #fcf0b8;
+            --gold-mid: #d4af37;
+            --gold-dark: #996e15;
+            --ivory: #fdf6e3;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle at 50% 0%, #3d0c1c 0%, #240510 45%, #120207 100%);
+            color: var(--ivory);
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        .font-serif-display { font-family: 'Cormorant Garamond', serif; }
+        .font-script { font-family: 'Great Vibes', cursive; }
+        .font-cinzel { font-family: 'Cinzel', serif; }
+
+        /* Shimmering Antique Gold Foil Text */
+        .gold-foil-text {
+            background: linear-gradient(
+                110deg,
+                #b88a28 0%,
+                #f5df98 22%,
+                #d4af37 45%,
+                #fff4c2 55%,
+                #d4af37 78%,
+                #a37618 100%
+            );
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: goldShimmer 5.5s linear infinite;
+        }
+
+        @keyframes goldShimmer {
+            0% { background-position: 0% center; }
+            100% { background-position: 220% center; }
+        }
+
+        /* Luxury Glassmorphism Cards */
+        .royal-card {
+            background: linear-gradient(145deg, rgba(65, 14, 30, 0.55) 0%, rgba(28, 5, 13, 0.72) 100%);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(252, 240, 184, 0.15);
+            transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .royal-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(245, 223, 152, 0.65);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55), 0 0 22px rgba(212, 175, 55, 0.18);
+        }
+
+        /* Glowing Gold Button */
+        .gold-btn {
+            background: linear-gradient(135deg, #c59b27 0%, #f5df98 48%, #c99a24 100%);
+            color: #24050e;
+            box-shadow: 0 6px 24px rgba(212, 175, 55, 0.38), inset 0 1px 1px rgba(255, 255, 255, 0.7);
+            transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gold-btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+            transform: skewX(-20deg);
+            transition: left 0.6s ease;
+        }
+
+        .gold-btn:hover::after {
+            left: 140%;
+        }
+
+        .gold-btn:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.55);
+        }
+
+        .gold-btn:active {
+            transform: scale(0.98);
+        }
+
+        /* Secondary Outline Button */
+        .gold-outline-btn {
+            background: rgba(43, 6, 18, 0.55);
+            border: 1px solid rgba(212, 175, 55, 0.55);
+            color: #fcf0b8;
+            transition: all 0.3s ease;
+        }
+
+        .gold-outline-btn:hover {
+            background: rgba(212, 175, 55, 0.15);
+            border-color: #f5df98;
+            box-shadow: 0 0 18px rgba(212, 175, 55, 0.25);
+        }
+
+        /* Wax Seal & Opening Envelope */
+        #opening-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 50;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at 50% 45%, #3d0c1c 0%, #1d040c 60%, #0e0105 100%);
+            transition: opacity 0.9s cubic-bezier(0.4, 0, 0.2, 1), transform 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        #opening-overlay.unveiled {
+            opacity: 0;
+            transform: scale(1.08);
+            pointer-events: none;
+        }
+
+        .envelope-card {
+            background: linear-gradient(160deg, #3b0a19 0%, #22040d 55%, #160208 100%);
+            border: 1.5px solid rgba(212, 175, 55, 0.55);
+            box-shadow:
+                0 25px 65px rgba(0, 0, 0, 0.75),
+                0 0 40px rgba(212, 175, 55, 0.16),
+                inset 0 0 30px rgba(212, 175, 55, 0.08);
+            position: relative;
+        }
+
+        .envelope-inner-border {
+            position: absolute;
+            inset: 10px;
+            border: 1px solid rgba(212, 175, 55, 0.28);
+            pointer-events: none;
+        }
+
+        /* Glowing Golden Wax Seal */
+        .wax-seal {
+            width: 104px;
+            height: 104px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 32% 30%, #fff2b2 0%, #e0b84c 35%, #b3821c 75%, #754f09 100%);
+            box-shadow:
+                0 0 0 4px rgba(212, 175, 55, 0.25),
+                0 0 28px rgba(212, 175, 55, 0.55),
+                inset 0 3px 8px rgba(255, 255, 255, 0.65),
+                inset 0 -5px 10px rgba(82, 50, 4, 0.75);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            position: relative;
+            animation: sealPulse 2.8s ease-in-out infinite;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+        }
+
+        .wax-seal::before {
+            content: '';
+            position: absolute;
+            inset: 7px;
+            border-radius: 50%;
+            border: 1.5px dashed rgba(94, 58, 6, 0.55);
+        }
+
+        .wax-seal:hover {
+            transform: scale(1.07);
+        }
+
+        .wax-seal.breaking {
+            animation: sealBreak 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes sealPulse {
+            0%, 100% { box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.2), 0 0 24px rgba(212, 175, 55, 0.45), inset 0 3px 8px rgba(255, 255, 255, 0.65), inset 0 -5px 10px rgba(82, 50, 4, 0.75); }
+            50% { box-shadow: 0 0 0 10px rgba(212, 175, 55, 0.08), 0 0 38px rgba(245, 223, 152, 0.75), inset 0 3px 8px rgba(255, 255, 255, 0.65), inset 0 -5px 10px rgba(82, 50, 4, 0.75); }
+        }
+
+        @keyframes sealBreak {
+            0% { transform: scale(1) rotate(0deg); opacity: 1; }
+            45% { transform: scale(1.28) rotate(8deg); opacity: 0.9; filter: brightness(1.5); }
+            100% { transform: scale(1.75) rotate(-10deg); opacity: 0; }
+        }
+
+        /* Scroll Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Slow Mandala Rotation */
+        .spin-slow {
+            animation: spinSlow 36s linear infinite;
+        }
+
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Silver & Gold Shimmer Accent */
+        .silver-gold-text {
+            background: linear-gradient(
+                110deg,
+                #d1d5db 0%,
+                #ffffff 25%,
+                #f5df98 50%,
+                #e5e7eb 75%,
+                #d4af37 100%
+            );
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: goldShimmer 5s linear infinite;
+        }
+
+        /* Ornate Portrait Frame Styling */
+        .portrait-frame {
+            position: relative;
+            background: linear-gradient(145deg, rgba(68, 15, 32, 0.72) 0%, rgba(24, 4, 11, 0.88) 100%);
+            border: 1.5px solid rgba(212, 175, 55, 0.5);
+            box-shadow:
+                0 16px 38px rgba(0, 0, 0, 0.55),
+                0 0 24px rgba(212, 175, 55, 0.14),
+                inset 0 0 20px rgba(252, 240, 184, 0.08);
+            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.45s ease, box-shadow 0.45s ease;
+        }
+
+        .portrait-frame:hover {
+            transform: translateY(-6px);
+            border-color: rgba(252, 240, 184, 0.85);
+            box-shadow:
+                0 22px 46px rgba(0, 0, 0, 0.65),
+                0 0 32px rgba(212, 175, 55, 0.3);
+        }
+
+        .portrait-frame img {
+            transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .portrait-frame:hover img {
+            transform: scale(1.04);
+        }
+
+        .portrait-inner-mat {
+            border: 1px solid rgba(229, 231, 235, 0.32);
+            box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.5);
+        }
+
+        @keyframes gentleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .float-subtle {
+            animation: gentleFloat 6s ease-in-out infinite;
+        }
+
+        /* Canvas Layer */
+        #magic-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        /* Modal Backdrop */
+        .modal-backdrop {
+            background: rgba(12, 2, 6, 0.82);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-500/30 selection:text-amber-100">
+
+    <!-- Magical Fireflies, Stardust & Interactive Sparkles Canvas -->
+    <canvas id="magic-canvas"></canvas>
+
+    <!-- Floating Audio Toggle Button -->
+    <button id="audio-toggle" aria-label="Toggle Magical Chimes" title="Toggle Magical Chimes"
+        class="fixed top-4 right-4 z-40 w-11 h-11 rounded-full royal-card flex items-center justify-center text-amber-200 hover:text-amber-100 cursor-pointer">
+        <!-- Sound On Icon -->
+        <svg id="icon-sound-on" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5z"></path>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14"></path>
+        </svg>
+        <!-- Sound Off Icon -->
+        <svg id="icon-sound-off" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5z"></path>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M23 9l-6 6M17 9l6 6"></path>
+        </svg>
+    </button>
+
+    <!-- =========================================================
+         1. OPENING REVEAL SCREEN (ENVELOPE & WAX SEAL)
+         ========================================================= -->
+    <div id="opening-overlay" class="px-5">
+        <div class="envelope-card w-full max-w-md rounded-3xl p-8 sm:p-10 text-center relative z-20">
+            <div class="envelope-inner-border rounded-2xl"></div>
+
+            <!-- Subtle Top Emblem -->
+            <div class="flex justify-center mb-4">
+                <svg class="w-12 h-12 text-amber-300/80" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+                    <circle cx="32" cy="32" r="24" stroke-dasharray="3 3" />
+                    <path d="M32 10 L36 28 L54 32 L36 36 L32 54 L28 36 L10 32 L28 28 Z" fill="rgba(212,175,55,0.22)" />
+                </svg>
+            </div>
+
+            <p class="font-cinzel text-[11px] sm:text-xs tracking-[0.3em] uppercase text-amber-200/80 mb-2">
+                25th Silver Jubilee Celebration
+            </p>
+            <h1 class="font-serif-display text-3xl sm:text-4xl font-semibold gold-foil-text mb-1">
+                Mahesh &amp; Mansi
+            </h1>
+            <p class="font-serif-display italic text-lg text-amber-100/80 mb-8">
+                25 Years of Love &amp; Togetherness
+            </p>
+
+            <!-- Glowing Wax Seal -->
+            <div class="flex justify-center mb-8">
+                <button id="wax-seal-btn" class="wax-seal focus:outline-none" aria-label="Open Magical Invitation">
+                    <div class="flex flex-col items-center leading-none select-none text-[#3b1f04]">
+                        <span class="font-cinzel font-bold text-xl tracking-tight">25</span>
+                        <span class="font-cinzel font-semibold text-[10px] tracking-widest mt-0.5">M &amp; M</span>
+                    </div>
+                </button>
+            </div>
+
+            <button id="open-invite-btn" class="gold-btn font-cinzel text-xs sm:text-sm font-bold tracking-[0.18em] uppercase px-7 py-3.5 rounded-full w-full sm:w-auto cursor-pointer">
+                Open Magical Invitation
+            </button>
+
+            <p class="text-[11px] text-amber-200/60 mt-5 tracking-wide">
+                Tap the golden seal to unveil
+            </p>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         2. MAIN INVITATION CONTENT
+         ========================================================= -->
+    <main id="main-content" class="relative z-20 max-w-3xl mx-auto px-4 sm:px-6 pb-20 pt-10 opacity-0 transition-opacity duration-1000">
+
+        <!-- HERO SECTION -->
+        <section class="text-center pt-6 pb-8 sm:pt-10 sm:pb-10 relative">
+            <!-- Ornate Animated Mandala Backdrop -->
+            <div class="flex justify-center mb-5 reveal">
+                <div class="relative w-24 h-24 sm:w-28 sm:h-28 flex items-center justify-center">
+                    <svg class="w-full h-full text-amber-400/50 spin-slow" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1">
+                        <circle cx="60" cy="60" r="54" stroke-dasharray="4 4"/>
+                        <circle cx="60" cy="60" r="42"/>
+                        <path d="M60 6 L68 48 L114 60 L68 72 L60 114 L52 72 L6 60 L52 48 Z" fill="rgba(212,175,55,0.12)"/>
+                        <path d="M22 22 L54 50 L98 22 L70 54 L98 98 L66 70 L22 98 L50 66 Z" fill="rgba(212,175,55,0.08)"/>
+                    </svg>
+                    <div class="absolute flex flex-col items-center leading-tight">
+                        <span class="font-cinzel text-base font-bold silver-gold-text">25</span>
+                        <span class="font-cinzel text-[9px] tracking-[0.22em] uppercase text-amber-200/80">Years</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Silver Jubilee Crest Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/10 border border-amber-300/40 mb-4 reveal">
+                <span class="text-amber-200 text-xs">✦</span>
+                <span class="font-cinzel text-[11px] sm:text-xs tracking-[0.26em] uppercase silver-gold-text font-semibold">
+                    25th Anniversary • Silver Jubilee
+                </span>
+                <span class="text-amber-200 text-xs">✦</span>
+            </div>
+
+            <p class="font-serif-display italic text-lg sm:text-xl text-amber-100/85 max-w-lg mx-auto mb-3 reveal">
+                With immense joy &amp; blessings, we warmly invite you and your family to celebrate the
+            </p>
+
+            <h2 class="font-cinzel text-sm sm:text-base tracking-[0.22em] uppercase text-amber-300 font-semibold mb-3 reveal">
+                Silver Jubilee Marriage Anniversary
+            </h2>
+
+            <!-- Couple Names with Subtle "25" Watermark -->
+            <div class="my-4 relative reveal">
+                <span aria-hidden="true" class="pointer-events-none select-none absolute inset-0 flex items-center justify-center font-serif-display font-bold text-[120px] sm:text-[160px] text-amber-300/[0.06] leading-none">
+                    25
+                </span>
+                <h1 class="font-script text-5xl sm:text-7xl leading-tight gold-foil-text py-2 relative z-10">
+                    Mahesh &amp; Mansi
+                </h1>
+                <p class="font-cinzel text-lg sm:text-2xl tracking-[0.35em] uppercase text-amber-100/90 mt-1 relative z-10">
+                    Kosumbkar
+                </p>
+            </div>
+
+            <!-- Decorative Gold Floral Divider -->
+            <div class="flex items-center justify-center gap-3 my-6 reveal">
+                <span class="h-[1px] w-16 sm:w-24 bg-gradient-to-r from-transparent to-amber-400/70"></span>
+                <svg class="w-6 h-6 text-amber-300" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"/>
+                </svg>
+                <span class="h-[1px] w-16 sm:w-24 bg-gradient-to-l from-transparent to-amber-400/70"></span>
+            </div>
+
+            <p class="text-sm sm:text-base text-amber-100/80 max-w-xl mx-auto leading-relaxed reveal">
+                Celebrating <span class="text-amber-200 font-medium">25 Years of Love, Togetherness &amp; Family</span> — join us for a magical celebration at <span class="text-amber-200 font-medium">Aadhar Nivas kolambe</span>.
+            </p>
+        </section>
+
+        <!-- =========================================================
+             DECORATIVE SILVER JUBILEE PORTRAIT GALLERY
+             ========================================================= -->
+        <section id="gallery-section" class="py-6 sm:py-10 relative">
+            <div class="text-center mb-7 reveal">
+                <p class="font-cinzel text-[11px] sm:text-xs tracking-[0.28em] uppercase text-amber-300/85 mb-1">
+                    A Quarter Century of Memories
+                </p>
+                <h3 class="font-serif-display text-3xl sm:text-4xl font-semibold gold-foil-text">
+                    25 Years of Cherished Moments
+                </h3>
+                <p class="text-xs text-amber-200/70 mt-1.5">
+                    Tap any portrait to view full screen
+                </p>
+            </div>
+
+            <!-- Top Row: Two Couple Portraits -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6 mb-6">
+                <!-- Frame 1: Couple Portrait -->
+                <div class="portrait-frame rounded-3xl p-3.5 sm:p-4 cursor-pointer group reveal" data-photo-index="0">
+                    <!-- Corner Filigree Accents -->
+                    <span class="pointer-events-none absolute top-2 left-2 w-5 h-5 border-t border-l border-amber-300/70 rounded-tl-xl z-10"></span>
+                    <span class="pointer-events-none absolute top-2 right-2 w-5 h-5 border-t border-r border-amber-300/70 rounded-tr-xl z-10"></span>
+                    <span class="pointer-events-none absolute bottom-2 left-2 w-5 h-5 border-b border-l border-amber-300/70 rounded-bl-xl z-10"></span>
+                    <span class="pointer-events-none absolute bottom-2 right-2 w-5 h-5 border-b border-r border-amber-300/70 rounded-br-xl z-10"></span>
+
+                    <div class="portrait-inner-mat rounded-2xl overflow-hidden aspect-[4/5] relative bg-[#1a030a]">
+                        <img id="gallery-img-0"
+                             src="0aafb31c.png"
+                             alt="Mahesh & Mansi Kosumbkar - Together Always"
+                             class="w-full h-full object-cover object-top"
+                             onerror="if(!this.dataset.triedFallback){this.dataset.triedFallback='1';this.src='IMG_1713.jpg';}else{this.onerror=null;this.src='https://placehold.co/600x750/2b0612/fcf0b8?text=Mahesh+%26+Mansi%0ATogether+Always';}">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#160309]/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+                        <div class="absolute bottom-3 left-3 right-3 text-center">
+                            <p class="font-script text-2xl sm:text-3xl text-amber-200 drop-shadow">Together Always</p>
+                            <p class="font-cinzel text-[10px] tracking-[0.24em] uppercase text-amber-100/80">Mahesh &amp; Mansi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frame 2: Festive Couple Portrait -->
+                <div class="portrait-frame rounded-3xl p-3.5 sm:p-4 cursor-pointer group reveal" data-photo-index="1">
+                    <!-- Corner Filigree Accents -->
+                    <span class="pointer-events-none absolute top-2 left-2 w-5 h-5 border-t border-l border-amber-300/70 rounded-tl-xl z-10"></span>
+                    <span class="pointer-events-none absolute top-2 right-2 w-5 h-5 border-t border-r border-amber-300/70 rounded-tr-xl z-10"></span>
+                    <span class="pointer-events-none absolute bottom-2 left-2 w-5 h-5 border-b border-l border-amber-300/70 rounded-bl-xl z-10"></span>
+                    <span class="pointer-events-none absolute bottom-2 right-2 w-5 h-5 border-b border-r border-amber-300/70 rounded-br-xl z-10"></span>
+
+                    <div class="portrait-inner-mat rounded-2xl overflow-hidden aspect-[4/5] relative bg-[#1a030a]">
+                        <img id="gallery-img-1"
+                             src="da35f182.png"
+                             alt="25 Years of Grace & Joy - Silver Jubilee Couple"
+                             class="w-full h-full object-cover object-top"
+                             onerror="if(!this.dataset.triedFallback){this.dataset.triedFallback='1';this.src='IMG_1101.jpg';}else{this.onerror=null;this.src='https://placehold.co/600x750/2b0612/fcf0b8?text=25+Years+of+Grace+%26+Joy%0ASilver+Jubilee+Couple';}">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#160309]/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+                        <div class="absolute bottom-3 left-3 right-3 text-center">
+                            <p class="font-script text-2xl sm:text-3xl text-amber-200 drop-shadow">25 Years of Grace &amp; Joy</p>
+                            <p class="font-cinzel text-[10px] tracking-[0.24em] uppercase text-amber-100/80">Silver Jubilee Couple</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Centerpiece Frame 3: Full Kosumbkar Family Portrait -->
+            <div class="portrait-frame rounded-3xl p-4 sm:p-5 cursor-pointer group reveal float-subtle" data-photo-index="2">
+                <!-- Golden Ribbon Badge -->
+                <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 z-20 px-4 py-1 rounded-full bg-gradient-to-r from-[#b88a28] via-[#f5df98] to-[#b88a28] text-[#24050e] shadow-lg border border-amber-100/60 whitespace-nowrap">
+                    <span class="font-cinzel text-[10px] sm:text-xs font-bold tracking-[0.22em] uppercase">
+                        ✦ Silver Jubilee Family ✦
+                    </span>
+                </div>
+
+                <!-- Ornate Corner Flourishes -->
+                <span class="pointer-events-none absolute top-2.5 left-2.5 w-7 h-7 border-t-2 border-l-2 border-amber-300/75 rounded-tl-2xl z-10"></span>
+                <span class="pointer-events-none absolute top-2.5 right-2.5 w-7 h-7 border-t-2 border-r-2 border-amber-300/75 rounded-tr-2xl z-10"></span>
+                <span class="pointer-events-none absolute bottom-2.5 left-2.5 w-7 h-7 border-b-2 border-l-2 border-amber-300/75 rounded-bl-2xl z-10"></span>
+                <span class="pointer-events-none absolute bottom-2.5 right-2.5 w-7 h-7 border-b-2 border-r-2 border-amber-300/75 rounded-br-2xl z-10"></span>
+
+                <div class="portrait-inner-mat rounded-2xl overflow-hidden aspect-[4/4.3] sm:aspect-[16/13] relative bg-[#1a030a]">
+                    <img id="gallery-img-2"
+                         src="153cfc12.png"
+                         alt="The Kosumbkar Family — Yash, Mansi, Mahesh & Jeet"
+                         class="w-full h-full object-cover object-top"
+                         onerror="if(!this.dataset.triedFallback){this.dataset.triedFallback='1';this.src='IMG_0907.jpg';}else{this.onerror=null;this.src='https://placehold.co/900x700/2b0612/fcf0b8?text=The+Kosumbkar+Family%0AYash%2C+Mansi%2C+Mahesh+%26+Jeet';}">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#160309]/90 via-[#160309]/15 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4 text-center">
+                        <p class="font-script text-3xl sm:text-4xl gold-foil-text drop-shadow">The Kosumbkar Family</p>
+                        <p class="font-cinzel text-[11px] sm:text-xs tracking-[0.26em] uppercase text-amber-100/90 mt-0.5">
+                            Yash • Mansi • Mahesh • Jeet
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Discreet Photo Customizer Button -->
+            <div class="flex justify-center mt-4 reveal">
+                <button id="open-photo-customizer-btn"
+                        class="inline-flex items-center gap-1.5 text-[11px] text-amber-200/65 hover:text-amber-100 px-3.5 py-1.5 rounded-full bg-amber-400/5 hover:bg-amber-400/15 border border-amber-400/20 transition cursor-pointer">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                    </svg>
+                    <span>Customize / Preview Local Photos</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- LIVE COUNTDOWN TIMER -->
+        <section class="pb-8 reveal">
+            <div class="royal-card rounded-3xl p-5 sm:p-7 max-w-xl mx-auto text-center">
+                <p class="font-cinzel text-[11px] sm:text-xs tracking-[0.25em] uppercase text-amber-300/90 mb-4">
+                    Counting Down to the Silver Jubilee
+                </p>
+                <div class="grid grid-cols-4 gap-2 sm:gap-4" id="countdown-grid">
+                    <div class="bg-[#1b040b]/70 border border-amber-400/25 rounded-2xl py-3 px-2">
+                        <div id="cd-days" class="font-serif-display text-3xl sm:text-4xl font-bold gold-foil-text">00</div>
+                        <div class="text-[10px] sm:text-xs uppercase tracking-widest text-amber-200/70 mt-1">Days</div>
+                    </div>
+                    <div class="bg-[#1b040b]/70 border border-amber-400/25 rounded-2xl py-3 px-2">
+                        <div id="cd-hours" class="font-serif-display text-3xl sm:text-4xl font-bold gold-foil-text">00</div>
+                        <div class="text-[10px] sm:text-xs uppercase tracking-widest text-amber-200/70 mt-1">Hours</div>
+                    </div>
+                    <div class="bg-[#1b040b]/70 border border-amber-400/25 rounded-2xl py-3 px-2">
+                        <div id="cd-mins" class="font-serif-display text-3xl sm:text-4xl font-bold gold-foil-text">00</div>
+                        <div class="text-[10px] sm:text-xs uppercase tracking-widest text-amber-200/70 mt-1">Mins</div>
+                    </div>
+                    <div class="bg-[#1b040b]/70 border border-amber-400/25 rounded-2xl py-3 px-2">
+                        <div id="cd-secs" class="font-serif-display text-3xl sm:text-4xl font-bold gold-foil-text">00</div>
+                        <div class="text-[10px] sm:text-xs uppercase tracking-widest text-amber-200/70 mt-1">Secs</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVENT HIGHLIGHTS & DETAILS -->
+        <section class="py-6 sm:py-8">
+            <div class="text-center mb-8 reveal">
+                <p class="font-cinzel text-xs tracking-[0.28em] uppercase text-amber-300/80 mb-1">Celebration Details</p>
+                <h3 class="font-serif-display text-3xl sm:text-4xl font-semibold gold-foil-text">When &amp; Where</h3>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                <!-- Card 1: Date -->
+                <div class="royal-card rounded-3xl p-6 text-center reveal">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-2xl bg-amber-400/10 border border-amber-400/30 flex items-center justify-center text-amber-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                            <rect x="3" y="4" width="18" height="18" rx="3"></rect>
+                            <path d="M16 2v4M8 2v4M3 10h18"></path>
+                        </svg>
+                    </div>
+                    <p class="font-cinzel text-xs tracking-[0.2em] uppercase text-amber-300/80 mb-1">Save The Date</p>
+                    <h4 class="font-serif-display text-2xl font-bold text-amber-50">Saturday, 2nd January 2027</h4>
+                    <p class="text-xs sm:text-sm text-amber-100/75 mt-2">
+                        25th Silver Jubilee celebration followed by dinner &amp; overnight stay
+                    </p>
+                </div>
+
+                <!-- Card 2: Venue -->
+                <div class="royal-card rounded-3xl p-6 text-center reveal">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-2xl bg-amber-400/10 border border-amber-400/30 flex items-center justify-center text-amber-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 1114 0C19 14.8 12 21 12 21z"></path>
+                            <circle cx="12" cy="9.5" r="2.5"></circle>
+                        </svg>
+                    </div>
+                    <p class="font-cinzel text-xs tracking-[0.2em] uppercase text-amber-300/80 mb-1">Venue</p>
+                    <h4 class="font-serif-display text-2xl font-bold text-amber-50">Aadhar Nivas kolambe</h4>
+                    <div class="mt-3">
+                        <a id="maps-link-btn" href="#" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 text-xs font-medium text-amber-200 hover:text-amber-100 border border-amber-400/40 rounded-full px-4 py-1.5 bg-amber-400/10 transition">
+                            <span>View on Google Maps</span>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Overnight Stay -->
+                <div class="royal-card rounded-3xl p-6 text-center reveal">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-2xl bg-amber-400/10 border border-amber-400/30 flex items-center justify-center text-amber-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+                        </svg>
+                    </div>
+                    <p class="font-cinzel text-xs tracking-[0.2em] uppercase text-amber-300/80 mb-1">Overnight Stay</p>
+                    <h4 class="font-serif-display text-2xl font-bold text-amber-50">Comfortable Family Stay</h4>
+                    <p class="text-xs sm:text-sm text-amber-100/75 mt-2">
+                        Separate male &amp; female stay arrangements have been thoughtfully planned for all families.
+                    </p>
+                </div>
+
+                <!-- Card 4: Hosts -->
+                <div class="royal-card rounded-3xl p-6 text-center reveal">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-2xl bg-amber-400/10 border border-amber-400/30 flex items-center justify-center text-amber-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <p class="font-cinzel text-xs tracking-[0.2em] uppercase text-amber-300/80 mb-1">Hosted With Love By</p>
+                    <h4 class="font-serif-display text-2xl font-bold text-amber-50">Yash Kosumbkar<br>&amp; Jeet Kosumbkar</h4>
+                    <p class="text-xs sm:text-sm text-amber-100/75 mt-1.5">
+                        Proud Sons
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP CALL-TO-ACTION SECTION -->
+        <section class="py-10 sm:py-12 reveal">
+            <div class="royal-card rounded-3xl p-7 sm:p-10 text-center relative overflow-hidden">
+                <!-- Corner Gold Flourishes -->
+                <div class="absolute top-3 left-3 w-8 h-8 border-t-2 border-l-2 border-amber-400/40 rounded-tl-xl"></div>
+                <div class="absolute top-3 right-3 w-8 h-8 border-t-2 border-r-2 border-amber-400/40 rounded-tr-xl"></div>
+                <div class="absolute bottom-3 left-3 w-8 h-8 border-b-2 border-l-2 border-amber-400/40 rounded-bl-xl"></div>
+                <div class="absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-amber-400/40 rounded-br-xl"></div>
+
+                <p class="font-cinzel text-xs tracking-[0.28em] uppercase text-amber-300/90 mb-2">
+                    Kindly Confirm Your Presence
+                </p>
+                <h3 class="font-serif-display text-3xl sm:text-4xl font-semibold gold-foil-text mb-3">
+                    Family RSVP
+                </h3>
+                <p class="text-sm sm:text-base text-amber-100/80 max-w-lg mx-auto leading-relaxed mb-6">
+                    To help us arrange comfortable separate male &amp; female stay and catering for every family, please submit your exact headcount by <span id="rsvp-deadline-text" class="text-amber-200 font-semibold">24th December 2026</span>.
+                </p>
+
+                <button id="rsvp-btn" class="gold-btn font-cinzel text-sm font-bold tracking-[0.16em] uppercase px-8 py-4 rounded-full w-full sm:w-auto inline-flex items-center justify-center gap-2.5 cursor-pointer">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <span>RSVP via Google Form</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- UTILITY ACTIONS: CALENDAR & WHATSAPP SHARE -->
+        <section class="py-4 reveal">
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                <button id="calendar-btn" class="gold-outline-btn font-medium text-sm px-6 py-3.5 rounded-full w-full sm:w-auto inline-flex items-center justify-center gap-2 cursor-pointer">
+                    <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                        <path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4"></path>
+                    </svg>
+                    <span>Add to Calendar (.ics)</span>
+                </button>
+
+                <button id="whatsapp-btn" class="gold-outline-btn font-medium text-sm px-6 py-3.5 rounded-full w-full sm:w-auto inline-flex items-center justify-center gap-2 cursor-pointer">
+                    <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path>
+                    </svg>
+                    <span>Share on WhatsApp</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="text-center pt-12 pb-6 reveal">
+            <div class="flex items-center justify-center gap-3 mb-5">
+                <span class="h-[1px] w-12 bg-gradient-to-r from-transparent to-amber-400/50"></span>
+                <span class="text-amber-300 text-sm">✦</span>
+                <span class="h-[1px] w-12 bg-gradient-to-l from-transparent to-amber-400/50"></span>
+            </div>
+            <p class="font-serif-display italic text-lg sm:text-xl text-amber-100/85 max-w-md mx-auto">
+                "Your presence and blessings are the greatest gift we could ask for."
+            </p>
+            <p class="font-cinzel text-xs tracking-[0.22em] uppercase text-amber-300/85 mt-4">
+                Warm Regards, Yash &amp; Jeet Kosumbkar
+            </p>
+        </footer>
+    </main>
+
+    <!-- =========================================================
+         3. FULL-SCREEN MAGICAL LIGHTBOX MODAL
+         ========================================================= -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 modal-backdrop">
+        <div class="relative w-full max-w-2xl flex flex-col items-center">
+            <!-- Close Button -->
+            <button id="lightbox-close-btn" aria-label="Close Lightbox"
+                class="self-end mb-3 w-10 h-10 rounded-full royal-card flex items-center justify-center text-amber-200 hover:text-amber-100 cursor-pointer">
+                ✕
+            </button>
+
+            <!-- Framed Photo Container -->
+            <div class="portrait-frame rounded-3xl p-3 sm:p-4 w-full relative">
+                <span class="pointer-events-none absolute top-2 left-2 w-6 h-6 border-t-2 border-l-2 border-amber-300/80 rounded-tl-xl z-10"></span>
+                <span class="pointer-events-none absolute top-2 right-2 w-6 h-6 border-t-2 border-r-2 border-amber-300/80 rounded-tr-xl z-10"></span>
+                <span class="pointer-events-none absolute bottom-2 left-2 w-6 h-6 border-b-2 border-l-2 border-amber-300/80 rounded-bl-xl z-10"></span>
+                <span class="pointer-events-none absolute bottom-2 right-2 w-6 h-6 border-b-2 border-r-2 border-amber-300/80 rounded-br-xl z-10"></span>
+
+                <div class="rounded-2xl overflow-hidden bg-[#140208] flex items-center justify-center max-h-[68vh]">
+                    <img id="lightbox-img" src="" alt="Anniversary Memory" class="max-h-[68vh] w-auto object-contain mx-auto">
+                </div>
+
+                <!-- Navigation Arrows -->
+                <button id="lightbox-prev-btn" aria-label="Previous Photo"
+                    class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-11 sm:h-11 rounded-full royal-card flex items-center justify-center text-amber-200 hover:text-amber-100 cursor-pointer">
+                    ‹
+                </button>
+                <button id="lightbox-next-btn" aria-label="Next Photo"
+                    class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-11 sm:h-11 rounded-full royal-card flex items-center justify-center text-amber-200 hover:text-amber-100 cursor-pointer">
+                    ›
+                </button>
+            </div>
+
+            <!-- Lightbox Caption -->
+            <div class="text-center mt-4">
+                <p id="lightbox-title" class="font-script text-3xl sm:text-4xl gold-foil-text">Together Always</p>
+                <p id="lightbox-subtitle" class="font-cinzel text-xs tracking-[0.25em] uppercase text-amber-200/85 mt-0.5">Mahesh &amp; Mansi</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         4. PHOTO CUSTOMIZER MODAL (Preview / Swap Local Photos)
+         ========================================================= -->
+    <div id="photo-customizer-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop">
+        <div class="royal-card w-full max-w-md rounded-3xl p-6 sm:p-7 relative">
+            <button id="close-customizer-btn" aria-label="Close Photo Customizer"
+                class="absolute top-4 right-4 w-9 h-9 rounded-full bg-amber-400/10 border border-amber-400/30 flex items-center justify-center text-amber-200 hover:bg-amber-400/20 cursor-pointer">
+                ✕
+            </button>
+
+            <p class="font-cinzel text-[11px] tracking-[0.25em] uppercase text-amber-300 mb-1">Gallery Customizer</p>
+            <h3 class="font-serif-display text-2xl font-bold gold-foil-text mb-2">
+                Preview Your Portraits
+            </h3>
+            <p class="text-xs text-amber-100/75 mb-5 leading-relaxed">
+                Select your downloaded portraits (<code class="text-amber-300">0aafb31c.png</code>, <code class="text-amber-300">da35f182.png</code>, <code class="text-amber-300">153cfc12.png</code>) to preview them live in the frames.
+            </p>
+
+            <div class="space-y-3.5 text-left">
+                <div>
+                    <label class="block text-xs text-amber-200/90 mb-1">1. Couple Portrait ("Together Always")</label>
+                    <input type="file" accept="image/*" data-target-index="0"
+                        class="photo-file-input w-full text-xs text-amber-100 file:mr-3 file:py-2 file:px-3.5 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-amber-400/20 file:text-amber-200 hover:file:bg-amber-400/30 cursor-pointer">
+                </div>
+                <div>
+                    <label class="block text-xs text-amber-200/90 mb-1">2. Festive Couple Portrait ("25 Years of Grace &amp; Joy")</label>
+                    <input type="file" accept="image/*" data-target-index="1"
+                        class="photo-file-input w-full text-xs text-amber-100 file:mr-3 file:py-2 file:px-3.5 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-amber-400/20 file:text-amber-200 hover:file:bg-amber-400/30 cursor-pointer">
+                </div>
+                <div>
+                    <label class="block text-xs text-amber-200/90 mb-1">3. Full Family Photo ("The Kosumbkar Family")</label>
+                    <input type="file" accept="image/*" data-target-index="2"
+                        class="photo-file-input w-full text-xs text-amber-100 file:mr-3 file:py-2 file:px-3.5 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-amber-400/20 file:text-amber-200 hover:file:bg-amber-400/30 cursor-pointer">
+                </div>
+            </div>
+
+            <button id="done-customizer-btn" class="gold-btn font-cinzel text-xs font-bold tracking-[0.15em] uppercase w-full py-3 rounded-full mt-6 cursor-pointer">
+                Done
+            </button>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full royal-card text-xs sm:text-sm text-amber-100 opacity-0 pointer-events-none transition-all duration-300 translate-y-3 whitespace-nowrap">
+        Notification message
+    </div>
+
+    <script>
+        /* =========================================================
+           HOST CONFIGURATION — PASTE YOUR REAL LINKS HERE
+           ========================================================= */
+        const CONFIG = {
+            // Paste your live Google Form link below (e.g., "https://forms.gle/xxxxxxxx")
+            GOOGLE_FORM_URL: "https://forms.gle/BEQxZ11oKP7aUv2Z9",
+
+            // Paste Aadhar Nivas kolambe's Google Maps link below
+            MAPS_URL: "https://maps.app.goo.gl/eorxFJJd3CrhM1ZaA",
+
+            // RSVP deadline displayed on the invitation
+            RSVP_DEADLINE: "24th December 2026",
+
+            // Event Date & Time (IST) for Countdown & Calendar
+            EVENT_ISO_DATE: "2027-01-02T16:00:00+05:30"
+        };
+
+        /* =========================================================
+           TOAST NOTIFICATION HELPER (No alert() used)
+           ========================================================= */
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.remove('opacity-0', 'translate-y-3');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-3');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }, 3200);
+        }
+
+        /* =========================================================
+           WEB AUDIO API — MAGICAL HARP / CHIME ARPEGGIO
+           ========================================================= */
+        let audioCtx = null;
+        let isMuted = false;
+
+        function playMagicalChime() {
+            if (isMuted) return;
+            try {
+                const AudioContext = window.AudioContext || window.webkitAudioContext;
+                if (!audioCtx) audioCtx = new AudioContext();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                // Warm D Major Pentatonic / Lydian harp notes (Hz)
+                const notes = [293.66, 369.99, 440.00, 554.37, 587.33, 739.99, 880.00, 1174.66];
+                const now = audioCtx.currentTime;
+
+                notes.forEach((freq, i) => {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+
+                    osc.type = i % 2 === 0 ? 'sine' : 'triangle';
+                    osc.frequency.setValueAtTime(freq, now + i * 0.11);
+
+                    gain.gain.setValueAtTime(0.0001, now + i * 0.11);
+                    gain.gain.exponentialRampToValueAtTime(0.085, now + i * 0.11 + 0.04);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.11 + 2.2);
+
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+
+                    osc.start(now + i * 0.11);
+                    osc.stop(now + i * 0.11 + 2.3);
+                });
+            } catch (err) {
+                // Gracefully ignore if browser blocks audio
+            }
+        }
+
+        function updateAudioIcons() {
+            const onIcon = document.getElementById('icon-sound-on');
+            const offIcon = document.getElementById('icon-sound-off');
+            if (isMuted) {
+                onIcon.classList.add('hidden');
+                offIcon.classList.remove('hidden');
+            } else {
+                onIcon.classList.remove('hidden');
+                offIcon.classList.add('hidden');
+            }
+        }
+
+        /* =========================================================
+           HTML5 CANVAS — GOLDEN FIREFLIES, STARDUST & SPARKLES
+           ========================================================= */
+        const canvas = document.getElementById('magic-canvas');
+        const ctx = canvas.getContext('2d');
+        let width = 0, height = 0;
+        let fireflies = [];
+        let sparkles = [];
+
+        function resizeCanvas() {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+            initFireflies();
+        }
+
+        function initFireflies() {
+            const count = Math.min(55, Math.floor((width * height) / 16000));
+            fireflies = [];
+            for (let i = 0; i < count; i++) {
+                fireflies.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    r: Math.random() * 2.2 + 0.8,
+                    vx: (Math.random() - 0.5) * 0.35,
+                    vy: -Math.random() * 0.35 - 0.08,
+                    alpha: Math.random(),
+                    alphaSpeed: (Math.random() * 0.015 + 0.005) * (Math.random() < 0.5 ? 1 : -1)
+                });
+            }
+        }
+
+        function spawnSparkles(x, y, count = 4, speed = 2.2) {
+            const palette = ['#fcf0b8', '#d4af37', '#e5e7eb', '#ffffff'];
+            for (let i = 0; i < count; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const vel = Math.random() * speed + 0.4;
+                sparkles.push({
+                    x,
+                    y,
+                    vx: Math.cos(angle) * vel,
+                    vy: Math.sin(angle) * vel,
+                    size: Math.random() * 2.8 + 1.2,
+                    life: 1,
+                    decay: Math.random() * 0.022 + 0.015,
+                    hue: palette[Math.floor(Math.random() * palette.length)]
+                });
+            }
+        }
+
+        function animateCanvas() {
+            ctx.clearRect(0, 0, width, height);
+
+            // Draw & update drifting fireflies
+            for (let i = 0; i < fireflies.length; i++) {
+                const f = fireflies[i];
+                f.x += f.vx;
+                f.y += f.vy;
+                f.alpha += f.alphaSpeed;
+
+                if (f.alpha <= 0.1 || f.alpha >= 0.95) f.alphaSpeed *= -1;
+                if (f.y < -10) f.y = height + 10;
+                if (f.x < -10) f.x = width + 10;
+                if (f.x > width + 10) f.x = -10;
+
+                const grad = ctx.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.r * 4.5);
+                grad.addColorStop(0, `rgba(252, 240, 184, ${f.alpha})`);
+                grad.addColorStop(0.4, `rgba(212, 175, 55, ${f.alpha * 0.5})`);
+                grad.addColorStop(1, 'rgba(212, 175, 55, 0)');
+
+                ctx.fillStyle = grad;
+                ctx.beginPath();
+                ctx.arc(f.x, f.y, f.r * 4.5, 0, Math.PI * 2);
+                ctx.fill();
+            }
+
+            // Draw & update interactive sparkles
+            for (let i = sparkles.length - 1; i >= 0; i--) {
+                const s = sparkles[i];
+                s.x += s.vx;
+                s.y += s.vy;
+                s.vy += 0.02; // gentle gravity
+                s.life -= s.decay;
+
+                if (s.life <= 0) {
+                    sparkles.splice(i, 1);
+                    continue;
+                }
+
+                ctx.save();
+                ctx.globalAlpha = s.life;
+                ctx.fillStyle = s.hue;
+                ctx.beginPath();
+                ctx.arc(s.x, s.y, s.size, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            }
+
+            requestAnimationFrame(animateCanvas);
+        }
+
+        // Interactive sparkle trail on mouse / touch
+        let lastSparkleTime = 0;
+        function handlePointerSparkle(x, y) {
+            const now = Date.now();
+            if (now - lastSparkleTime > 35) {
+                spawnSparkles(x, y, 2, 1.4);
+                lastSparkleTime = now;
+            }
+        }
+
+        window.addEventListener('mousemove', (e) => handlePointerSparkle(e.clientX, e.clientY));
+        window.addEventListener('touchmove', (e) => {
+            if (e.touches && e.touches[0]) {
+                handlePointerSparkle(e.touches[0].clientX, e.touches[0].clientY);
+            }
+        }, { passive: true });
+
+        /* =========================================================
+           COUNTDOWN TIMER TO 2ND JANUARY 2027
+           ========================================================= */
+        function updateCountdown() {
+            const target = new Date(CONFIG.EVENT_ISO_DATE).getTime();
+            const now = Date.now();
+            const diff = Math.max(0, target - now);
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const mins = Math.floor((diff / (1000 * 60)) % 60);
+            const secs = Math.floor((diff / 1000) % 60);
+
+            document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+            document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+            document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+        }
+
+        /* =========================================================
+           ADD TO CALENDAR (.ICS FILE GENERATOR)
+           ========================================================= */
+        function downloadICS() {
+            const icsContent = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Kosumbkar Family//25th Anniversary Invitation//EN',
+                'BEGIN:VEVENT',
+                'DTSTART:20270102T103000Z',
+                'DTEND:20270103T063000Z',
+                'SUMMARY:Mahesh & Mansi Kosumbkar - 25th Silver Jubilee Marriage Anniversary',
+                'LOCATION:Aadhar Nivas kolambe',
+                'DESCRIPTION:25th Silver Jubilee Marriage Anniversary Celebration of Mahesh & Mansi Kosumbkar, hosted by Yash & Jeet Kosumbkar. Overnight celebration with separate male & female family stay arrangements.',
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'Mahesh-Mansi-Anniversary-2Jan2027.ics';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+            showToast('Calendar invite downloaded!');
+        }
+
+        /* =========================================================
+           INITIALIZATION & EVENT LISTENERS
+           ========================================================= */
+        window.addEventListener('resize', resizeCanvas);
+
+        window.onload = function () {
+            resizeCanvas();
+            animateCanvas();
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // Apply Config values
+            document.getElementById('maps-link-btn').href = CONFIG.MAPS_URL;
+            document.getElementById('rsvp-deadline-text').textContent = CONFIG.RSVP_DEADLINE;
+
+            // Opening Seal Reveal Logic
+            const overlay = document.getElementById('opening-overlay');
+            const mainContent = document.getElementById('main-content');
+            const waxSeal = document.getElementById('wax-seal-btn');
+            const openBtn = document.getElementById('open-invite-btn');
+            let isOpened = false;
+
+            function openInvitation() {
+                if (isOpened) return;
+                isOpened = true;
+
+                // Burst golden sparkles from the center of the wax seal
+                const rect = waxSeal.getBoundingClientRect();
+                spawnSparkles(rect.left + rect.width / 2, rect.top + rect.height / 2, 42, 5.2);
+
+                waxSeal.classList.add('breaking');
+                playMagicalChime();
+                updateAudioIcons();
+
+                setTimeout(() => {
+                    overlay.classList.add('unveiled');
+                    mainContent.classList.remove('opacity-0');
+                    initScrollReveal();
+                }, 420);
+
+                setTimeout(() => {
+                    overlay.style.display = 'none';
+                }, 1350);
+            }
+
+            waxSeal.addEventListener('click', openInvitation);
+            openBtn.addEventListener('click', openInvitation);
+
+            // Audio Toggle
+            document.getElementById('audio-toggle').addEventListener('click', () => {
+                isMuted = !isMuted;
+                updateAudioIcons();
+                if (!isMuted) {
+                    playMagicalChime();
+                    showToast('Magical chimes enabled');
+                } else {
+                    showToast('Audio muted');
+                }
+            });
+
+            // RSVP Button Logic
+            document.getElementById('rsvp-btn').addEventListener('click', () => {
+                const isPlaceholder = !CONFIG.GOOGLE_FORM_URL || CONFIG.GOOGLE_FORM_URL === 'YOUR_GOOGLE_FORM_LINK_HERE';
+                if (isPlaceholder) {
+                    showToast('Please add your Google Form link in CONFIG.');
+                } else {
+                    window.open(CONFIG.GOOGLE_FORM_URL, '_blank', 'noopener,noreferrer');
+                }
+            });
+
+            // =========================================================
+            // GALLERY LIGHTBOX & PHOTO CUSTOMIZER LOGIC
+            // =========================================================
+            const galleryItems = [
+                {
+                    title: 'Together Always',
+                    subtitle: 'Mahesh & Mansi Kosumbkar'
+                },
+                {
+                    title: '25 Years of Grace & Joy',
+                    subtitle: 'Silver Jubilee Couple'
+                },
+                {
+                    title: 'The Kosumbkar Family',
+                    subtitle: 'Yash • Mansi • Mahesh • Jeet'
+                }
+            ];
+
+            let currentLightboxIndex = 0;
+            const lightboxModal = document.getElementById('lightbox-modal');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxTitle = document.getElementById('lightbox-title');
+            const lightboxSubtitle = document.getElementById('lightbox-subtitle');
+
+            function openLightbox(index) {
+                currentLightboxIndex = (index + galleryItems.length) % galleryItems.length;
+                const sourceImg = document.getElementById(`gallery-img-${currentLightboxIndex}`);
+                lightboxImg.src = sourceImg.currentSrc || sourceImg.src;
+                lightboxTitle.textContent = galleryItems[currentLightboxIndex].title;
+                lightboxSubtitle.textContent = galleryItems[currentLightboxIndex].subtitle;
+
+                lightboxModal.classList.remove('hidden');
+                lightboxModal.classList.add('flex');
+                spawnSparkles(window.innerWidth / 2, window.innerHeight / 2, 24, 3.6);
+            }
+
+            function closeLightbox() {
+                lightboxModal.classList.add('hidden');
+                lightboxModal.classList.remove('flex');
+            }
+
+            document.querySelectorAll('[data-photo-index]').forEach((card) => {
+                card.addEventListener('click', () => {
+                    const idx = parseInt(card.getAttribute('data-photo-index'), 10);
+                    openLightbox(idx);
+                });
+            });
+
+            document.getElementById('lightbox-close-btn').addEventListener('click', closeLightbox);
+            document.getElementById('lightbox-prev-btn').addEventListener('click', (e) => {
+                e.stopPropagation();
+                openLightbox(currentLightboxIndex - 1);
+            });
+            document.getElementById('lightbox-next-btn').addEventListener('click', (e) => {
+                e.stopPropagation();
+                openLightbox(currentLightboxIndex + 1);
+            });
+
+            lightboxModal.addEventListener('click', (e) => {
+                if (e.target === lightboxModal) closeLightbox();
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (lightboxModal.classList.contains('hidden')) return;
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') openLightbox(currentLightboxIndex - 1);
+                if (e.key === 'ArrowRight') openLightbox(currentLightboxIndex + 1);
+            });
+
+            // Local Photo Customizer Modal
+            const customizerModal = document.getElementById('photo-customizer-modal');
+            const openCustomizerBtn = document.getElementById('open-photo-customizer-btn');
+            const closeCustomizerBtn = document.getElementById('close-customizer-btn');
+            const doneCustomizerBtn = document.getElementById('done-customizer-btn');
+
+            function closeCustomizer() {
+                customizerModal.classList.add('hidden');
+                customizerModal.classList.remove('flex');
+            }
+
+            openCustomizerBtn.addEventListener('click', () => {
+                customizerModal.classList.remove('hidden');
+                customizerModal.classList.add('flex');
+            });
+            closeCustomizerBtn.addEventListener('click', closeCustomizer);
+            doneCustomizerBtn.addEventListener('click', closeCustomizer);
+            customizerModal.addEventListener('click', (e) => {
+                if (e.target === customizerModal) closeCustomizer();
+            });
+
+            document.querySelectorAll('.photo-file-input').forEach((input) => {
+                input.addEventListener('change', (e) => {
+                    const file = e.target.files && e.target.files[0];
+                    if (!file) return;
+                    const idx = input.getAttribute('data-target-index');
+                    const targetImg = document.getElementById(`gallery-img-${idx}`);
+                    const objectUrl = URL.createObjectURL(file);
+                    targetImg.src = objectUrl;
+                    showToast('Portrait updated in gallery!');
+                });
+            });
+
+            // Add to Calendar
+            document.getElementById('calendar-btn').addEventListener('click', downloadICS);
+
+            // Share on WhatsApp
+            document.getElementById('whatsapp-btn').addEventListener('click', () => {
+                const rsvpLinkText = CONFIG.GOOGLE_FORM_URL !== 'YOUR_GOOGLE_FORM_LINK_HERE'
+                    ? `\nRSVP here: ${CONFIG.GOOGLE_FORM_URL}`
+                    : '';
+                const text = encodeURIComponent(
+                    `✨ 25th Silver Jubilee Marriage Anniversary Invitation ✨\n\nYou and your family are warmly invited to celebrate 25 wonderful years of Mahesh & Mansi Kosumbkar!\n\n📅 Date: Saturday, 2nd January 2027\n📍 Venue: Aadhar Nivas kolambe\n🌙 Stay: Overnight celebration with separate male & female stay arrangements\n\nWarm regards,\nYash Kosumbkar & Jeet Kosumbkar${rsvpLinkText}`
+                );
+                window.open(`https://wa.me/?text=${text}`, '_blank', 'noopener,noreferrer');
+            });
+        };
+
+        /* =========================================================
+           INTERSECTION OBSERVER FOR SCROLL REVEALS
+           ========================================================= */
+        function initScrollReveal() {
+            const elements = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            elements.forEach((el) => observer.observe(el));
+        }
+    </script>
+</body>
+</html>
